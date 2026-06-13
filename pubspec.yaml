@@ -1,0 +1,38 @@
+name: orange_hub
+description: "A comprehensive Flutter application for exploring orange varieties in Pakistan"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Add assets for orange data and images
+  assets:
+    - assets/orange.json
+    - assets/images/blood_orange.jpeg
+    - assets/images/malta_orange.jpeg
+    - assets/images/succari_orange.jpeg
+    - assets/images/feutrell's_early_orange.jpeg
+    - assets/images/valencia_orange.jpeg
+    - assets/images/jaffa_orange.jpeg
+    - assets/images/murcot_hony_oranges.jpeg
+    - assets/images/nagpur_santra_orange.jpeg
+    - assets/images/kinu_orange.jpeg
+    - assets/images/mosambi_orange.jpeg

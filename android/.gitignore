@@ -1,0 +1,24 @@
+# Firebase
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Keystore
+android/key.properties
+*.jks
+*.keystore
+
+# Local machine config
+android/local.properties
+
+# Gradle cache
+android/.gradle/
+
+# Flutter generated
+.metadata
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+*.iml

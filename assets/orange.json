@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Kinnow Orange",
+    "description": "Sweet and juicy citrus fruit, most popular in Pakistan",
+    "location": "Sargodha, Toba Tek Singh, Sahiwal, Multan",
+    "details": "Kinnow is a high yielding mandarin hybrid cultivated extensively in Pakistan. It is a cross between King and Willow Leaf mandarin. The fruit is known for its excellent taste, rich flavor, and high juice content. Kinnow has a bright orange color with thin, easily peelable skin. The flesh is tender, juicy, and contains few seeds. It is considered one of the best quality citrus fruits grown in Pakistan.",
+    "healthBenefits": "Rich in Vitamin C which boosts immunity and fights infections. Contains antioxidants that help protect cells from damage. High fiber content aids in digestion and prevents constipation. Helps in weight management due to low calories. Contains potassium which is good for heart health. The flavonoids present help reduce inflammation. Supports healthy skin and promotes collagen production. Helps in iron absorption and prevents anemia.",
+    "session": "November to March",
+    "imagePath": "assets/images/kinu_orange.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Mosambi (Sweet Lime)",
+    "description": "Mild sweet citrus with pale yellow-green color",
+    "location": "Karachi, Hyderabad, Thatta, Mirpur Khas",
+    "details": "Mosambi, also known as Sweet Lime, is a popular citrus fruit in Pakistan with a sweet and mildly acidic taste. The fruit has a thin, smooth, greenish-yellow skin that is somewhat difficult to peel. The pulp is tender, extremely juicy, and pale yellow in color. It has a refreshing taste and is less acidic compared to other citrus fruits. Mosambi is often consumed as fresh juice and is highly valued for its cooling properties in hot weather.",
+    "healthBenefits": "Excellent source of Vitamin C that strengthens immune system. Acts as a natural coolant and prevents heat strokes. Helps in treating scurvy and other vitamin C deficiency diseases. Beneficial for digestive health and relieves constipation. Good for urinary tract health and helps dissolve kidney stones. Supports healthy pregnancy and reduces morning sickness. Contains calcium which strengthens bones and teeth. Helps in detoxifying the body and purifying blood.",
+    "session": "October to February",
+    "imagePath": "assets/images/mosambi_orange.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Blood Orange",
+    "description": "Distinctive deep red flesh with berry-like flavor",
+    "location": "Islamabad, Rawalpindi, Peshawar, Mardan",
+    "details": "Blood Orange is a unique variety of orange characterized by its crimson red flesh. The distinctive color comes from the presence of anthocyanins, a pigment common in many flowers and fruits but uncommon in citrus. The flavor is stronger and more berry-like than typical oranges. The skin may have a red blush, but it is often similar to regular oranges. Blood oranges are less common in Pakistan but are gaining popularity due to their unique taste and appearance.",
+    "healthBenefits": "High in anthocyanins which are powerful antioxidants. Helps reduce inflammation and oxidative stress. Supports cardiovascular health and reduces cholesterol. Rich in Vitamin C and folate for overall immunity. May help prevent certain types of cancers. Beneficial for eye health and vision. Supports brain health and cognitive function. Helps in managing blood sugar levels and is diabetic-friendly.",
+    "session": "December to April",
+    "imagePath": "assets/images/blood_orange.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Malta Orange",
+    "description": "Sweet and seedless variety perfect for eating",
+    "location": "Lahore, Faisalabad, Gujranwala, Sialkot",
+    "details": "Malta Orange is a sweet, seedless variety of orange that is popular in Pakistan for fresh consumption. It has a bright orange color with smooth, relatively thick skin that is moderately easy to peel. The segments are juicy and sweet with minimal acidity, making it perfect for eating fresh. Malta oranges are medium to large in size and have excellent keeping quality. They are preferred by many consumers for their sweetness and lack of seeds.",
+    "healthBenefits": "Packed with Vitamin C for immune system support. Contains dietary fiber that promotes digestive health. Low in calories making it ideal for weight loss diets. Rich in potassium which regulates blood pressure. Contains folate important for cell growth and metabolism. Antioxidants help fight free radicals and aging. Supports skin health and reduces wrinkles. Helps maintain healthy cholesterol levels.",
+    "session": "November to February",
+    "imagePath": "assets/images/malta_orange.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Succari Orange",
+    "description": "Extra sweet variety with thin skin",
+    "location": "Sargodha, Jhang, Chiniot, Khanewal",
+    "details": "Succari Orange, named after its exceptional sweetness ('Succari' means sweet), is a prized variety in Pakistan. It features a thin, smooth skin that is bright orange in color and very easy to peel. The flesh is extremely juicy and sweet with very low acidity. The segments separate easily and the fruit has minimal seeds. Succari oranges are medium-sized and highly aromatic. This variety is particularly favored for its superior taste and is often sold at premium prices in markets.",
+    "healthBenefits": "Excellent source of natural sugars providing instant energy. High Vitamin C content boosts immunity naturally. Contains hesperidin which supports heart health. Helps in maintaining healthy blood pressure levels. Rich in calcium for strong bones and teeth. Supports healthy skin with its antioxidant properties. Aids in proper digestion and prevents bloating. Contains magnesium which helps in muscle and nerve function.",
+    "session": "December to March",
+    "imagePath": "assets/images/succari_orange.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Feutrell's Early",
+    "description": "Early season sweet orange variety",
+    "location": "Quetta, Kalat, Ziarat, Pishin",
+    "details": "Feutrell's Early is an early maturing orange variety grown in the cooler regions of Pakistan, particularly Balochistan. It is one of the first oranges to appear in the market season. The fruit is medium-sized with a bright orange color and smooth skin. It has a sweet taste with moderate acidity and is very juicy. The segments are tender and easy to separate. This variety is valued for being available early in the citrus season when other varieties are not yet ripe.",
+    "healthBenefits": "Rich in Vitamin C which prevents colds and flu. Contains beta-carotene good for eye health. Helps in reducing bad cholesterol levels. Supports healthy pregnancy with its folate content. Aids in wound healing and tissue repair. Contains thiamine which supports nervous system. Helps maintain healthy mucous membranes. Provides natural hydration due to high water content.",
+    "session": "September to November",
+    "imagePath": "assets/images/feutrell's_early_orange.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Valencia Orange",
+    "description": "Perfect for juicing with high juice content",
+    "location": "Karachi, Larkana, Sukkur, Nawabshah",
+    "details": "Valencia Orange is one of the most popular oranges worldwide and is also cultivated in Pakistan, mainly in Sindh province. It is considered the best orange for juicing due to its high juice content and perfect balance of sweetness and acidity. The fruit is medium to large in size with a bright orange color. The skin is relatively thin and the flesh is very juicy with few seeds. Valencia oranges have excellent flavor and are available later in the season compared to other varieties.",
+    "healthBenefits": "Extremely high in Vitamin C for immune defense. Contains limonene which may have anti-cancer properties. Helps in maintaining healthy skin and preventing acne. Rich in dietary fiber for digestive health. Supports cardiovascular health and reduces heart disease risk. Contains potassium for electrolyte balance. Helps in collagen production for healthy joints. May help reduce the risk of stroke.",
+    "session": "February to June",
+    "imagePath": "assets/images/valencia_orange.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Jaffa Orange",
+    "description": "Large sweet orange with thick peel",
+    "location": "Islamabad, Abbottabad, Mansehra, Haripur",
+    "details": "Jaffa Orange is a large, sweet orange variety that is grown in the northern regions of Pakistan. It has a thick, slightly bumpy peel that is bright orange in color. The fruit is known for its excellent sweet flavor with low acidity. The flesh is tender, juicy, and contains moderate seeds. Jaffa oranges are relatively large in size and have good keeping quality. The thick peel makes them easier to transport and they remain fresh for longer periods.",
+    "healthBenefits": "High Vitamin C content strengthens immune system. Contains pectin which helps lower cholesterol. Good source of calcium for bone health. Helps in preventing kidney stones formation. Rich in antioxidants that fight cellular damage. Supports healthy digestion and prevents constipation. Contains folate essential for DNA synthesis. Helps maintain healthy blood sugar levels.",
+    "session": "November to March",
+    "imagePath": "assets/images/jaffa_orange.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Murcott (Honey Orange)",
+    "description": "Intensely sweet with honey-like flavor",
+    "location": "Multan, Bahawalpur, Rahim Yar Khan, Vehari",
+    "details": "Murcott, also known as Honey Orange or Honey Tangerine, is a late-season mandarin variety grown in southern Punjab. It is famous for its intensely sweet, honey-like flavor. The fruit is medium-sized with deep orange color and relatively thin, tight-fitting skin that can be somewhat difficult to peel. The flesh is extremely sweet and juicy with a rich flavor. Murcott oranges contain some seeds but the exceptional taste makes them highly desirable. They have excellent sugar content and are perfect for fresh consumption.",
+    "healthBenefits": "Extremely rich in Vitamin C for overall health. Contains natural sugars for quick energy boost. High in flavonoids with anti-inflammatory properties. Supports immune system and fights infections. Good source of fiber for digestive health. Contains potassium which supports heart function. Helps in maintaining healthy skin and complexion. Rich in antioxidants that slow down aging process.",
+    "session": "January to April",
+    "imagePath": "assets/images/murcot_hony_oranges.jpeg"
+  },
+  {
+    "id": 10,
+    "name": "Nagpur Santra",
+    "description": "Loose-skinned sweet variety easy to peel",
+    "location": "Lahore, Kasur, Okara, Sheikhupura",
+    "details": "Nagpur Santra is a loose-skinned mandarin variety that has been successfully adapted to Punjab's climate. It is characterized by its easy-to-peel skin and sweet, aromatic flavor. The fruit is medium-sized with bright orange color and puffy, loose skin that separates easily from the flesh. The segments are tender, very juicy, and sweet with pleasant aroma. It has moderate seeds. This variety is popular among consumers who prefer easy-to-peel citrus fruits and is often given to children due to its convenience.",
+    "healthBenefits": "Excellent source of Vitamin C and antioxidants. Helps boost metabolism and aids in weight loss. Contains synephrine which supports cardiovascular health. Rich in fiber promoting digestive wellness. Helps reduce inflammation in the body. Supports healthy skin and prevents premature aging. Contains calcium and magnesium for bone strength. May help in managing diabetes by regulating blood sugar.",
+    "session": "December to February",
+    "imagePath": "assets/images/nagpur_santra_orange.jpeg"
+  }
+]
